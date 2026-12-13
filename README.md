@@ -28,7 +28,7 @@ I'm a Lead Risk Engineer working in a project management consultancy company, wh
 
 | Project | Description |
 |---|---|
-| Raebbet | A risk register app that replaces the Excel spreadsheet, with risk trends over time and a dashboard. *Risk register without the rabbit hole.* |
+| Raebbt | A risk register app that replaces the Excel spreadsheet, with risk trends over time and a dashboard. *Risk register without the rabbit hole.* |
 | [Assistant Risk Agent](https://github.com/JosieNoradin/assistant-risk-agent) | An agentic AI assistant for risk engineering, combining risk intelligence, workflow automation, persistent context and human-in-the-loop controls. |
 | Borneo Fire Watch | A satellite-data-based fire monitoring and alerting experiment. |
 | ESP32 Projects | IoT, DIY electronics and microcontroller programming. |
