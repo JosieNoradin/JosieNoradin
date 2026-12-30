@@ -18,6 +18,15 @@
 
 I'm a Lead Risk Engineer working in a project management consultancy company, where overthinking is practically part of the job description. I'm interested in using technology to make everyday work a little smarter, and I spend my spare time building, breaking and experimenting with things — occasionally at the expense of my sanity and wallet.
 
+### Selected work
+
+- [RiskDN](https://josiesscratchpad.wordpress.com/2026/12/29/riskdn/): how I turned a risk register into a Monte Carlo risk analysis app and validated it.
+- [Risk Fishbone](https://github.com/JosieNoradin/Risk-Fishbone-App): a Windows app for creating fishbone diagrams from risk registers ([why I built it](https://josiesscratchpad.wordpress.com/2026/12/27/risk-fishbone-same-fishbone-less-fuss/)).
+- [Land Dashboard](https://josiesscratchpad.wordpress.com/2026/12/24/land-dashboard/): how I built an offline dashboard that updates from monthly Excel data.
+- [Assistant Risk Agent](https://github.com/JosieNoradin/assistant-risk-agent): open-source instructions for an AI risk reviewer ([how I taught it when to stop](https://josiesscratchpad.wordpress.com/2026/12/28/risk-bot-teaching-ai-when-to-stop/)).
+
+Read more on [Josie's Scratchpad](https://josiesscratchpad.wordpress.com/).
+
 ### 🔧 Things I'm interested in
 
 - **AI & LLMs** – AI assistants, agentic workflows, local models and AI governance.
